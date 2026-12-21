@@ -16,6 +16,7 @@
   },
   "icon": "Braces",
   "category": "developer",
+  "main": "extensions.js",
   "contributes": {
     "activityBar": [
       {
