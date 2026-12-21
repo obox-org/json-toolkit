@@ -8,7 +8,7 @@
   "author": "community",
   "publisher": "community",
   "source": "user",
-  "version": "1.4.2",
+  "version": "1.0.0",
   "description": {
     "zh-CN": "提供 JSON 格式化、压缩、语法校验与键计数统计的微前端工具。",
     "en-US": "Micro-frontend utility for formatting, minifying, validating, and inspecting JSON payloads.",
@@ -20,7 +20,11 @@
     "activityBar": [
       {
         "id": "json-toolkit.community.nav",
-        "title": { "zh-CN": "JSON 工具", "en-US": "JSON Toolkit", "ja-JP": "JSON ツール" },
+        "title": {
+          "zh-CN": "JSON 工具",
+          "en-US": "JSON Toolkit",
+          "ja-JP": "JSON ツール"
+        },
         "icon": "Braces",
         "order": 10,
         "actionType": "app",
@@ -30,7 +34,11 @@
     "apps": [
       {
         "id": "app.json-toolkit",
-        "name": { "zh-CN": "JSON 工具箱", "en-US": "JSON Toolkit", "ja-JP": "JSON ツールキット" },
+        "name": {
+          "zh-CN": "JSON 工具箱",
+          "en-US": "JSON Toolkit",
+          "ja-JP": "JSON ツールキット"
+        },
         "shortDescription": {
           "zh-CN": "实时格式化、压缩、校验与键数量统计",
           "en-US": "Format, minify, validate, and analyze JSON structures",
@@ -39,7 +47,10 @@
         "icon": "Braces",
         "category": "developer",
         "entry": "src/JsonToolkitApp.tsx",
-        "defaultSize": { "width": 780, "height": 520 }
+        "defaultSize": {
+          "width": 780,
+          "height": 520
+        }
       }
     ]
   }
